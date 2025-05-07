@@ -9,7 +9,6 @@ From Diabete
     ▪    https://github.com/Artificial-Pancreas/iAPS (iOS-based implementation using OpenAPS algorithms)  
     ◦    Note: Check the OpenAPS documentation for the latest active repositories, as some older ones are no longer maintained.  
 
-    
 2 Tidepool    
     ◦    GitHub Link: https://github.com/tidepool-org  
     ◦    Details: Tidepool’s organization on GitHub includes repositories for Tidepool Loop (e.g., https://github.com/tidepool-org/Loop) and data management tools like Tidepool Uploader. The Loop repository contains code for the FDA-reviewed hybrid closed-loop system.  
