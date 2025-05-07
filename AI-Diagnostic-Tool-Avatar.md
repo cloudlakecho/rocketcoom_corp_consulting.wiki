@@ -1,6 +1,16 @@
-From Diabete
+From Diabetes
 
 -----
+
+# 1. AI Usage of Diagnostic History
+
+1970s  
+CASNET (Causal-Associational Network) model developed at Rutgers University in 1976  
+glaucoma diagnosis and treatment  
+[Categorical and Probabilistic Reasoning in Medical Diagnosis Peter Szolovits, Ph.D. and Stephen G. Pauker, M.D.](https://groups.csail.mit.edu/medg/ftp/psz/Szolovits-Pauker78/Szolovits-Pauker78.html)
+
+
+# 2. Existing Algorithm  
 
 1    OpenAPS (Open Artificial Pancreas System)  
     ◦    GitHub Link: https://github.com/openaps  
