@@ -5,10 +5,13 @@ From Diabetes
 # 1. AI Usage of Diagnostic History
 
 1970s  
+
   <ul> 
+
 CASNET (Causal-Associational Network) model developed at Rutgers University in 1976  
 glaucoma diagnosis and treatment  
-[Categorical and Probabilistic Reasoning in Medical Diagnosis Peter Szolovits, Ph.D. and Stephen G. Pauker, M.D.](https://groups.csail.mit.edu/medg/ftp/psz/Szolovits-Pauker78/Szolovits-Pauker78.html)
+(Categorical and Probabilistic Reasoning in Medical Diagnosis Peter Szolovits, Ph.D. and Stephen G. Pauker, M.D.)[https://groups.csail.mit.edu/medg/ftp/psz/Szolovits-Pauker78/Szolovits-Pauker78.html]   
+
   </ul>
 
 # 2. Existing Algorithm  
@@ -27,7 +30,7 @@ glaucoma diagnosis and treatment
 
 3    iGM (IoT-enabled Glucose Monitoring Framework)  
     ◦    GitHub Link: not exist  
-    ◦    similar codebase: https://github.com/Phirat-Passi/Synapse-AI-IoT-CGM-Continuous-Glucose-Monitory-System   
+    ◦    similar code base: https://github.com/Phirat-Passi/Synapse-AI-IoT-CGM-Continuous-Glucose-Monitory-System   
     ◦    desktop version: https://github.com/nightscout/cgm-remote-monitor  
     ◦    TTGOT-ESP32   
 
